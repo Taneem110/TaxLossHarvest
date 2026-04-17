@@ -75,4 +75,5 @@ npm run build
 
 ## Deployment
 Deployed on Vercel:
-https://your-deployed-link.vercel.app
+https://tax-loss-harvest-mu.vercel.app/
+

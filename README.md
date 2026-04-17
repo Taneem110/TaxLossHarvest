@@ -3,10 +3,10 @@
 A responsive React app built for the KoinX Frontend Intern Assignment.
 
 ## Live Demo
-[Deployed Link](https://your-deployed-link.vercel.app)
+[Deployed Link](https://tax-loss-harvest-mu.vercel.app/)
 
 ## GitHub Repo
-[Repository Link](https://github.com/your-username/your-repo-name)
+[Repository Link](https://github.com/Taneem110/TaxLossHarvest)
 
 ## Features
 - Responsive UI based on the provided Figma
@@ -62,10 +62,10 @@ npm run build
 ## Screenshots
 
 ### Desktop
-![Desktop Screenshot](./screenshots/desktop-home.png)
+![Desktop Screenshot](./screenshots/desktop-view.jpeg)
 
 ### Mobile
-![Mobile Screenshot](./screenshots/mobile-view.png)
+![Mobile Screenshot](./screenshots/mobile-view.jpeg)
 
 ## Assumptions
 - API data is mocked locally based on assignment data.
